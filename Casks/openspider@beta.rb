@@ -1,6 +1,6 @@
 cask "openspider@beta" do
-  version "1.1.1"
-  sha256 "c799a0687e55749fe5d76ab538e4d888e0db1776ca3fc9bb61ba7400928bc86f"
+  version "1.1.2"
+  sha256 "e527139277d7e2786c94aef0d4d8b096792139ebeeee289963c1e14c42a5411f"
 
   url "https://github.com/wojcikdominik/openspider/releases/download/v#{version}/OpenSpider_#{version}_universal.dmg"
   name "OpenSpider"
